@@ -44,3 +44,5 @@ date,rule,structure,legs,entry_time,entry_spot,credit,exit_time,exit_spot,exit_c
 2026-11-27,H,Bear Call Spread,-1x25800CE +1x26000CE,10:40:48,25785.3,73.95,15:05:23,25592.5,36.95,profit booked (50% of credit),2405,8193
 2026-11-30,H,Bull Put Spread,-1x25850PE +1x25650PE,09:45:16,25842.5,71.7,10:04:49,25786.7,91.55,stop loss hit,-1290,8340
 2026-11-30,H,Bull Put Spread,-1x25850PE +1x25650PE,10:30:37,25838.2,74.75,13:16:51,25950.0,34.7,profit booked (50% of credit),2603,8141
+2026-12-01,H,Bull Put Spread,-1x26050PE +1x25850PE,09:45:42,26032.8,67.95,10:05:55,25956.8,100.5,stop loss hit,-2116,8583
+2026-12-01,H,Bear Call Spread,-1x25900CE +1x26100CE,10:30:13,25925.0,60.0,12:17:15,25999.4,107.6,stop loss hit,-3094,9100
