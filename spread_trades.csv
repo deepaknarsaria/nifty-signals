@@ -173,3 +173,7 @@ date,rule,structure,legs,entry_time,entry_net,exit_time,exit_net,reason,pnl_per_
 2026-12-22,B,Bear Put Spread (debit),+1x25300PE -1x25100PE,12:40:11,55.25,13:19:29,25.95,stop loss hit,-1904,3591,-2194
 2026-12-22,B,Bear Call Spread (credit),-1x25350CE +1x25550CE,13:35:08,-18.95,13:51:17,-46.2,stop loss hit,-1771,11768,-1609
 2026-12-22,B,Bear Put Spread (debit),+1x25350PE -1x25150PE,13:35:08,32.8,13:51:17,11.1,stop loss hit,-1410,2132,-1609
+2026-12-23,B,Bear Call Spread (credit),-1x25350CE +1x25550CE,10:30:46,-80.35,10:48:50,-90.55,stop loss hit,-663,7777,-1544
+2026-12-23,B,Bear Put Spread (debit),+1x25350PE -1x25150PE,10:30:46,75.15,10:48:50,66.9,stop loss hit,-536,4885,-1544
+2026-12-23,B,Bear Call Spread (credit),-1x25350CE +1x25550CE,11:10:08,-85.75,12:23:49,-99.4,stop loss hit,-887,7426,-1830
+2026-12-23,B,Bear Put Spread (debit),+1x25350PE -1x25150PE,11:10:08,69.25,12:23:49,56.65,stop loss hit,-819,4501,-1830
