@@ -81,3 +81,5 @@ date,rule,structure,legs,entry_time,entry_spot,credit,exit_time,exit_spot,exit_c
 2026-12-28,H,Bull Put Spread,-1x25300PE +1x25100PE,10:37:10,25315.6,40.0,12:12:56,25241.5,66.35,stop loss hit,-1713,10400
 2026-12-29,H,Bull Put Spread,-1x25400PE +1x25200PE,09:45:12,25390.8,46.55,10:16:01,25345.2,69.2,stop loss hit,-1472,9974
 2026-12-29,H,Bear Call Spread,-1x25350CE +1x25550CE,10:50:17,25328.9,34.35,11:24:21,25288.8,16.65,profit booked (50% of credit),1151,10767
+2026-12-30,H,Bull Put Spread,-1x25450PE +1x25250PE,09:45:19,25474.4,51.8,10:16:16,25425.7,65.8,stop loss hit,-910,9633
+2026-12-30,N,Iron Condor,-1x25550CE -1x25250PE +1x25750CE +1x25050PE,10:36:29,25407.0,101.4,15:10:00,25043.3,126.0,time exit,-1599,6409
