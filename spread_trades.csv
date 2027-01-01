@@ -207,3 +207,5 @@ date,rule,structure,legs,entry_time,entry_net,exit_time,exit_net,reason,pnl_per_
 2026-12-31,B,Bull Call Spread (debit),+1x25200CE -1x25400CE,13:05:45,98.75,13:32:57,79.9,stop loss hit,-1225,6419,-2577
 2026-12-31,A,Bull Put Spread (credit),-1x25150PE +1x24950PE,14:00:13,-60.6,15:10:05,-49.7,time exit,708,9061,2239
 2026-12-31,A,Bull Call Spread (debit),+1x25150CE -1x25350CE,14:00:13,91.7,15:10:05,105.9,time exit,923,5960,2239
+2027-01-01,B,Bull Put Spread (credit),-1x25250PE +1x25050PE,10:15:25,-69.1,13:49:04,-71.95,profit-protect stop hit,-185,8508,-1849
+2027-01-01,B,Bull Call Spread (debit),+1x25250CE -1x25450CE,10:15:25,81.35,13:49:04,72.9,profit-protect stop hit,-549,5288,-1849
